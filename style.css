@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.main-wrapper {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                      url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.8); 
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    max-width: 650px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Header */
+header h1 {
+    color: #1a2a6c;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+header h1 span {
+    color: #3498db;
+}
+
+.subtitle {
+    color: #3498db;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Tentang Saya */
+.section-title h2 {
+    margin: 40px 0 15px;
+    font-weight: 700;
+    color: #333;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title h2::after {
+    content: '';
+    display: block;
+    width: 50%;
+    height: 4px;
+    background: #3498db;
+    margin: 8px auto 0;
+    border-radius: 10px;
+}
+
+.desc {
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Hobi Grid */
+.hobi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.hobi-item {
+    background: white;
+    padding: 20px 10px;
+    border-radius: 15px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.hobi-item i {
+    font-size: 1.5rem;
+    color: #1a2a6c;
+}
+
+.hobi-item:hover {
+    transform: translateY(-10px);
+    background: #3498db;
+    color: white;
+}
+
+.hobi-item:hover i {
+    color: white;
+}
+
+/* Footer & Socials */
+footer {
+    margin-top: 50px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 20px;
+}
+
+.social-icons {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    color: #1a2a6c;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #3498db;
+}
+
+footer p {
+    font-size: 0.8rem;
+    color: #777;
+}
